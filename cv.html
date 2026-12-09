@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Fisher Kuan — Agentic Engineering Lead & AI Architect. One-page CV, printable as PDF.">
+    <meta name="description" content="Fisher Kuan — Agentic Engineering Lead. Tech lead for production AI and agentic systems. One-page CV, printable as PDF.">
     <title>Fisher Kuan — CV</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <style>
@@ -16,7 +16,7 @@
         body {
             font-family: 'Helvetica Neue', Arial, sans-serif;
             font-size: 10pt;
-            line-height: 1.35;
+            line-height: 1.3;
             color: #1a1a1a;
             background: #f0f0f0;
         }
@@ -26,7 +26,7 @@
             min-height: 297mm;
             margin: 20px auto;
             background: #fff;
-            padding: 11mm 14mm 9mm;
+            padding: 9mm 14mm 6mm;
         }
 
         /* Print button */
@@ -83,7 +83,7 @@
 
         /* Sections */
         section {
-            margin-bottom: 9px;
+            margin-bottom: 7px;
         }
 
         h2 {
@@ -121,7 +121,7 @@
 
         /* Experience */
         .job {
-            margin-bottom: 9px;
+            margin-bottom: 7px;
         }
 
         .job-header {
@@ -162,6 +162,12 @@
             font-size: 9pt;
             margin-bottom: 1px;
             color: #222;
+        }
+
+        .summary .featured {
+            margin-top: 3px;
+            font-size: 9pt;
+            color: #444;
         }
 
         .client {
@@ -259,7 +265,7 @@
 
             .page {
                 margin: 0;
-                padding: 11mm 14mm 9mm;
+                padding: 9mm 14mm 6mm;
                 box-shadow: none;
                 width: 100%;
                 min-height: auto;
@@ -284,7 +290,7 @@
 
         <header>
             <h1>Fisher Kuan</h1>
-            <p class="title">Agentic Engineering Lead · AI Architect & Engineer</p>
+            <p class="title">Agentic Engineering Lead · Tech lead for production AI and agentic systems</p>
             <div class="contact">
                 <a href="mailto:mail@fisherkuan.com">mail@fisherkuan.com</a>
                 <a href="https://linkedin.com/in/fisherkuan" target="_blank">linkedin.com/in/fisherkuan</a>
@@ -295,7 +301,7 @@
 
         <section class="summary">
             <h2>Summary</h2>
-            <p>Agentic Engineering Lead with 10+ years of engineering, 7 shipping production AI for Fortune 500 and public-sector clients. Leads MbarQ's agentic engineering practice — standards, tooling, and enablement for building software with AI agents — on top of end-to-end GenAI/LLM architecture and MLOps delivery.</p>
+            <p>Tech lead with 10+ years of engineering, 7 shipping production AI for Fortune 500 and public-sector clients. I lead MbarQ's agentic engineering practice: the standards, tooling and coaching that let engineers and AI agents ship together. I set technical direction, review the architecture and stay hands-on in the code. Re-tooled ahead of each wave: semiconductor R&amp;D → ML → MLOps → GenAI → agentic systems.</p>
         </section>
 
         <section class="skills">
@@ -325,6 +331,7 @@
                     <strong>Languages & Frameworks</strong><br>
                     <span>Python, PySpark, FastAPI, Docker, Airflow/Prefect</span>
                 </div>
+
             </div>
         </section>
 
@@ -344,8 +351,11 @@
                         <span class="role-date">May 2026 – Present</span>
                     </div>
                     <ul>
-                        <li>Lead MbarQ's agentic engineering practice — standards, tooling, and enablement for building with AI coding agents company-wide.</li>
-                        <li>Defined the LLM-Wiki way of working (agent-maintained team knowledge vault) and built its tooling: an autonomous Claude Code Teams bot on Azure and a desktop app for non-technical "AI Translators."</li>
+                        <li>Lead the agentic engineering practice for the whole company (about 20 people). Mentored 1 intern.</li>
+                        <li>Proposed this role; drive adoption of agentic ways of working. Go-to person on staffing projects for my solutions.</li>
+                        <li>Build the plugin, repos and vault where domain experts add skills; each case builds on earlier ones.</li>
+                        <li>Run an agentic delivery workflow internally: an AI orchestrator triages the backlog, starts coding agents, has a second model review each PR and merges only when the full test suite passes.</li>
+                        <li>Share knowledge via a guild, a blog series and presentations; proposed use cases indirectly won several projects. Sell and deploy these concepts at clients.</li>
                     </ul>
                 </div>
                 <div class="role">
@@ -354,11 +364,10 @@
                         <span class="role-date">Apr 2025 – May 2026</span>
                     </div>
                     <ul>
-                        <li>Led end-to-end GenAI engagements: discovery, architecture, hands-on implementation, and go-live support.</li>
+                        <li>Led end-to-end GenAI engagements. Built advanced RAG and chatbot solutions for public-sector clients, including data pipelines into Azure AI Search.</li>
                     </ul>
-                    <p class="client"><strong>LaunchPad</strong> — Modular RAG accelerator framework on Azure for enterprise chatbots, extended with an agentic architecture for multi-step workflows. Tech: Python, FastAPI, Azure OpenAI, LangChain, Vue 3.</p>
-                    <p class="client"><strong>Fiducia 4.0 (Puratos)</strong> — Predictive quality control: ML classifiers predicting run-level QC failures before lab results from process/sensor, raw-material lineage, and historical QC data; end-to-end Azure ML pipelines (per-product/per-criterion training, drift monitoring) across plants, with "golden recipe" analysis turning models into actionable process settings.</p>
                 </div>
+                <p class="client"><strong>Fiducia 4.0 (Puratos)</strong> — Predictive quality control: ML classifiers predicting run-level QC failures before lab results; end-to-end Azure ML pipelines (training per product and criterion, drift monitoring) across plants.</p>
             </div>
 
             <div class="job">
@@ -369,6 +378,7 @@
                     <span class="date">Apr 2024 – Mar 2025</span>
                 </div>
                 <ul>
+                    <li>Tech Lead of an AI team of 5.</li>
                     <li>Designed and implemented GenAI solutions (document intelligence, process optimization) using LlamaIndex and LLM APIs.</li>
                     <li>Mentored engineers in applied GenAI patterns, delivery practices, and client communication.</li>
                 </ul>
@@ -384,6 +394,7 @@
                 </div>
                 <ul>
                     <li>Coached junior ML engineers across the full lifecycle with emphasis on engineering quality.</li>
+                    <li>Mentored 1 intern and a team of junior ML engineers, plus 1 intern on Proximus.</li>
                 </ul>
                 <p class="client"><strong>Dynamic Pricing (Proximus)</strong> — Built RL-based dynamic pricing system driving 100% profit growth in nine months. Tech: Python, PyTorch.</p>
                 <p class="client"><strong>Chatbot (BNP Paribas Fortis)</strong> — Developed a secure on-premises chatbot service using Llama 2.</p>
