@@ -753,3 +753,15 @@ a:hover {
         gap: 12px;
     }
 }
+
+/* Frontier-arc one-liners (FK-818) */
+.job .role-summary {
+    font-style: italic;
+    color: var(--text-muted, inherit);
+    margin: -6px 0 12px;
+    font-size: 15px;
+}
+.section-note {
+    margin: -0.25rem 0 1.25rem;
+    color: var(--text-muted, inherit);
+}

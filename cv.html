@@ -16,7 +16,7 @@
         body {
             font-family: 'Helvetica Neue', Arial, sans-serif;
             font-size: 10pt;
-            line-height: 1.3;
+            line-height: 1.24;
             color: #1a1a1a;
             background: #f0f0f0;
         }
@@ -26,7 +26,7 @@
             min-height: 297mm;
             margin: 20px auto;
             background: #fff;
-            padding: 9mm 14mm 6mm;
+            padding: 8mm 14mm 5mm;
         }
 
         /* Print button */
@@ -48,8 +48,8 @@
         /* Header */
         header {
             border-bottom: 2px solid #1a1a1a;
-            padding-bottom: 7px;
-            margin-bottom: 10px;
+            padding-bottom: 6px;
+            margin-bottom: 7px;
         }
 
         header h1 {
@@ -83,7 +83,7 @@
 
         /* Sections */
         section {
-            margin-bottom: 7px;
+            margin-bottom: 6px;
         }
 
         h2 {
@@ -92,14 +92,14 @@
             text-transform: uppercase;
             letter-spacing: 0.8px;
             border-bottom: 1px solid #ccc;
-            padding-bottom: 3px;
-            margin-bottom: 6px;
+            padding-bottom: 2px;
+            margin-bottom: 4px;
             color: #1a1a1a;
         }
 
         /* Summary */
         .summary p {
-            font-size: 10pt;
+            font-size: 9.2pt;
             color: #222;
         }
 
@@ -107,7 +107,7 @@
         .skills-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 6px 14px;
+            gap: 4px 14px;
         }
 
         .skill-item strong {
@@ -115,13 +115,13 @@
         }
 
         .skill-item span {
-            font-size: 9pt;
+            font-size: 8.6pt;
             color: #555;
         }
 
         /* Experience */
         .job {
-            margin-bottom: 7px;
+            margin-bottom: 6px;
         }
 
         .job-header {
@@ -159,7 +159,7 @@
         }
 
         .job ul li {
-            font-size: 9pt;
+            font-size: 8.6pt;
             margin-bottom: 1px;
             color: #222;
         }
@@ -170,8 +170,15 @@
             color: #444;
         }
 
-        .client {
+        .role-summary {
             font-size: 8.5pt;
+            font-style: italic;
+            color: #555;
+            margin-bottom: 2px;
+        }
+
+        .client {
+            font-size: 8.1pt;
             color: #333;
             padding-left: 13px;
             margin-top: 2px;
@@ -265,7 +272,7 @@
 
             .page {
                 margin: 0;
-                padding: 9mm 14mm 6mm;
+                padding: 8mm 14mm 5mm;
                 box-shadow: none;
                 width: 100%;
                 min-height: auto;
@@ -301,7 +308,7 @@
 
         <section class="summary">
             <h2>Summary</h2>
-            <p>Tech lead with 10+ years of engineering, 7 shipping production AI for Fortune 500 and public-sector clients. I lead MbarQ's agentic engineering practice: the standards, tooling and coaching that let engineers and AI agents ship together. I set technical direction, review the architecture and stay hands-on in the code. Re-tooled ahead of each wave: semiconductor R&amp;D → ML → MLOps → GenAI → agentic systems.</p>
+            <p>Tech lead with 10+ years of engineering, 7 shipping production AI for Fortune 500 and public-sector clients. My motto is frontier: in my roles, skills, companies and people, I move to where AI is going next. The path: data science → ML → MLOps → GenAI → agentic systems. I lead MbarQ's agentic engineering practice and build the agentic system I work with every day. It is the foundation for how MbarQ operates and delivers to clients, and it builds itself. I set technical direction and stay hands-on in the code.</p>
         </section>
 
         <section class="skills">
@@ -351,10 +358,10 @@
                         <span class="role-date">May 2026 – Present</span>
                     </div>
                     <ul>
-                        <li>Lead the agentic engineering practice for the whole company (about 20 people). Mentored 1 intern.</li>
+                        <li>Lead the agentic engineering practice for the whole company (about 20 people); mentored 1 intern. I build the agentic system I work with every day, the foundation for how MbarQ operates and delivers.</li>
+                        <li>One team plugin, installed with one command or org-synced: team skills, guardrail hooks, a shared baseline. Domain experts add skills; each case builds on earlier ones. The same plugin installs on client VMs, and client tickets are worked by agent sessions in the same workflow.</li>
+                        <li>It builds itself: agents write the changes to its own repos (264 of 267 merged changes in its rules and hooks repo carry an agent session link), and a second model reviews each before merge.</li>
                         <li>Proposed this role; drive adoption of agentic ways of working. Go-to person on staffing projects for my solutions.</li>
-                        <li>Build the plugin, repos and vault where domain experts add skills; each case builds on earlier ones.</li>
-                        <li>Run an agentic delivery workflow internally: an AI orchestrator triages the backlog, starts coding agents, has a second model review each PR and merges only when the full test suite passes.</li>
                         <li>Share knowledge via a guild, a blog series and presentations; proposed use cases indirectly won several projects. Sell and deploy these concepts at clients.</li>
                     </ul>
                 </div>
@@ -377,6 +384,7 @@
                     </div>
                     <span class="date">Apr 2024 – Mar 2025</span>
                 </div>
+                <p class="role-summary">From MLOps into GenAI, as tech lead.</p>
                 <ul>
                     <li>Tech Lead of an AI team of 5.</li>
                     <li>Designed and implemented GenAI solutions (document intelligence, process optimization) using LlamaIndex and LLM APIs.</li>
@@ -392,6 +400,7 @@
                     </div>
                     <span class="date">Jan 2022 – Nov 2023</span>
                 </div>
+                <p class="role-summary">From machine learning into MLOps: models to production, and coaching others.</p>
                 <ul>
                     <li>Coached junior ML engineers across the full lifecycle with emphasis on engineering quality.</li>
                     <li>Mentored 1 intern and a team of junior ML engineers, plus 1 intern on Proximus.</li>
@@ -407,6 +416,7 @@
                     </div>
                     <span class="date">2015 – 2021</span>
                 </div>
+                <p class="role-summary">Data science and machine learning in production, from NLP to forecasting. It started with ML applied to semiconductor R&amp;D.</p>
                 <ul>
                     <li><strong>Arinti (Belgium) · AI Engineer</strong> — Demand forecasting for Unilever on Databricks/PySpark/Azure ML, reducing shortages and overproduction across facilities. (2020–2021)</li>
                     <li><strong>Crunch Analytics (Belgium) · Data Scientist</strong> — End-to-end NLP, web scraping, and optimization projects. (2019–2020)</li>
