@@ -232,18 +232,31 @@ a:hover {
 }
 
 /* Hero slash: one thin ochre line at 60 degrees from horizontal, from the hero's top edge to its
-   bottom edge, centred at 75% of the hero width and behind its content. Decorative. The line is tilted 30deg from
-   vertical, so its length is hero height / cos(30deg); the hero clips what sticks out. */
+   bottom edge, behind the content. Decorative. The line is tilted 30deg from vertical, so its length
+   is hero height / cos(30deg); the hero clips what sticks out.
+   Wide screens: centred at 25% of the hero width, left of the text column.
+   Narrow screens: hangs from the top edge at a fixed offset, so it runs through the empty top-left
+   corner and leaves the screen below the tagline, whatever the hero height. */
 .hero-slash {
     position: absolute;
     z-index: -1;
-    top: 50%;
-    left: 75%;
+    top: 0;
+    left: 110px;
     width: 1.5px;
     height: calc(100% / 0.8660254);
     background: var(--ochre);
-    transform: translate(-50%, -50%) rotate(30deg);
+    transform-origin: 50% 0;
+    transform: rotate(30deg);
     pointer-events: none;
+}
+
+@media (min-width: 1280px) {
+    .hero-slash {
+        top: 50%;
+        left: 25%;
+        transform-origin: 50% 50%;
+        transform: translate(-50%, -50%) rotate(30deg);
+    }
 }
 
 @media print {
