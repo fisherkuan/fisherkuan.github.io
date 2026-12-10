@@ -43,6 +43,7 @@
     --accent-hover: #122A20;
     --border: #D3D0C1;
     --nav-bg: rgba(243, 242, 236, 0.95);
+    --ochre: #D9A441;
 }
 
 /* Dark palette — applied via system preference (unless overridden to light)
@@ -219,6 +220,8 @@ a:hover {
 /* Hero Section */
 .hero {
     position: relative;
+    isolation: isolate;
+    overflow: hidden;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -226,6 +229,36 @@ a:hover {
     align-items: center;
     text-align: center;
     padding: 120px 24px;
+}
+
+/* ffaber slash: one thin ochre line at 60 degrees, decorative, behind the hero content.
+   Small in the top margin by default (clear of the text on phones); large beside the text column on wide screens. */
+.hero-slash {
+    position: absolute;
+    z-index: -1;
+    top: 24px;
+    left: 56px;
+    width: 1.5px;
+    height: 92px;
+    background: var(--ochre);
+    transform-origin: top left;
+    transform: rotate(30deg) translate(0, 0);
+    pointer-events: none;
+}
+
+@media (min-width: 1100px) {
+    .hero-slash {
+        top: 50%;
+        left: calc(50% + 400px);
+        height: 323px;
+        transform: rotate(30deg) translate(0, -50%);
+    }
+}
+
+@media print {
+    .hero-slash {
+        display: none;
+    }
 }
 
 .hero h1 {
@@ -648,8 +681,7 @@ a:hover {
 }
 
 .company-footer .slash {
-    color: var(--accent);
-    font-weight: 700;
+    color: var(--ochre);
 }
 
 .copyright {
