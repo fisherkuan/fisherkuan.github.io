@@ -230,34 +230,6 @@ a:hover {
     margin: 32px auto 36px;
 }
 
-/* Highlights strip */
-.highlights {
-    display: flex;
-    justify-content: center;
-    gap: 56px;
-    margin-bottom: 40px;
-}
-
-.highlight {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-.highlight-number {
-    font-size: 32px;
-    font-weight: 700;
-    color: var(--accent);
-    line-height: 1.2;
-}
-
-.highlight-label {
-    font-size: 13px;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: var(--text-muted);
-}
-
 .contact-links {
     display: flex;
     flex-direction: column;
@@ -279,38 +251,6 @@ a:hover {
 
 .contact-links svg {
     flex-shrink: 0;
-}
-
-/* Scroll hint */
-.scroll-hint {
-    position: absolute;
-    bottom: 40px;
-    left: 50%;
-    transform: translateX(-50%);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    color: var(--text-muted);
-    transition: color 0.2s ease;
-}
-
-.scroll-hint:hover {
-    color: var(--accent);
-}
-
-.scroll-text {
-    font-size: 13px;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    margin-bottom: 8px;
-}
-
-.scroll-arrow {
-    width: 16px;
-    height: 16px;
-    border-right: 3px solid currentColor;
-    border-bottom: 3px solid currentColor;
-    transform: rotate(45deg);
 }
 
 /* Sections */
@@ -653,8 +593,7 @@ a:hover {
 
     .nav,
     a,
-    .project-link,
-    .scroll-hint {
+    .project-link {
         transition: none;
     }
 }
@@ -680,18 +619,6 @@ a:hover {
 
     .hero .summary {
         font-size: 15px;
-    }
-
-    .highlights {
-        gap: 32px;
-    }
-
-    .highlight-number {
-        font-size: 26px;
-    }
-
-    .highlight-label {
-        font-size: 11px;
     }
 
     .contact-links {
