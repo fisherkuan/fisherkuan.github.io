@@ -232,13 +232,13 @@ a:hover {
 }
 
 /* Hero slash: one thin ochre line at 60 degrees from horizontal, from the hero's top edge to its
-   bottom edge, centred on the hero and behind its content. Decorative. The line is tilted 30deg from
+   bottom edge, centred at 75% of the hero width and behind its content. Decorative. The line is tilted 30deg from
    vertical, so its length is hero height / cos(30deg); the hero clips what sticks out. */
 .hero-slash {
     position: absolute;
     z-index: -1;
     top: 50%;
-    left: 50%;
+    left: 75%;
     width: 1.5px;
     height: calc(100% / 0.8660254);
     background: var(--ochre);
