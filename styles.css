@@ -231,28 +231,19 @@ a:hover {
     padding: 120px 24px;
 }
 
-/* Hero slash: one thin ochre line at 60 degrees, decorative, behind the hero content.
-   Small in the top margin by default (clear of the text on phones); large beside the text column on wide screens. */
+/* Hero slash: one thin ochre line at 60 degrees from horizontal, from the hero's top edge to its
+   bottom edge, centred on the hero and behind its content. Decorative. The line is tilted 30deg from
+   vertical, so its length is hero height / cos(30deg); the hero clips what sticks out. */
 .hero-slash {
     position: absolute;
     z-index: -1;
-    top: 24px;
-    left: 56px;
+    top: 50%;
+    left: 50%;
     width: 1.5px;
-    height: 92px;
+    height: calc(100% / 0.8660254);
     background: var(--ochre);
-    transform-origin: top left;
-    transform: rotate(30deg) translate(0, 0);
+    transform: translate(-50%, -50%) rotate(30deg);
     pointer-events: none;
-}
-
-@media (min-width: 1100px) {
-    .hero-slash {
-        top: 50%;
-        left: calc(50% + 400px);
-        height: 323px;
-        transform: rotate(30deg) translate(0, -50%);
-    }
 }
 
 @media print {
