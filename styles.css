@@ -761,7 +761,3 @@ a:hover {
     margin: -6px 0 12px;
     font-size: 15px;
 }
-.section-note {
-    margin: -0.25rem 0 1.25rem;
-    color: var(--text-muted, inherit);
-}
