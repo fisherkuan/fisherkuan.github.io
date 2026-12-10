@@ -6,7 +6,39 @@
     <meta name="description" content="Fisher Kuan — Tech lead at the AI frontier. One-page CV, printable as PDF.">
     <title>Fisher Kuan — CV</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
     <style>
+
+        /* Theme (ffaber: Forest, Porcelain, ochre). Print always uses the light set. */
+        @font-face { font-family: "Inter"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("fonts/inter-latin.woff2") format("woff2"); }
+        @font-face { font-family: "Source Serif 4"; font-style: normal; font-weight: 400 600; font-display: swap; src: url("fonts/source-serif-4-latin.woff2") format("woff2"); }
+        @font-face { font-family: "Source Serif 4"; font-style: italic; font-weight: 400 600; font-display: swap; src: url("fonts/source-serif-4-latin-italic.woff2") format("woff2"); }
+
+        :root {
+            color-scheme: light dark;
+            --desk: #E8E6DB;
+            --paper: #F3F2EC;
+            --ink: #1E3A30;
+            --body: #2E4A3F;
+            --muted: #4A5E54;
+            --rule: #B9B6A6;
+        }
+
+        @media screen and (prefers-color-scheme: dark) {
+            :root {
+                --desk: #14281F;
+                --paper: #1E3A30;
+                --ink: #F3F2EC;
+                --body: #DAD9CE;
+                --muted: #BCC6BA;
+                --rule: #3B5E50;
+            }
+        }
+
+        .summary p, .job ul li, .role-summary, .client, .cert-list li, .edu-list li, .languages p {
+            font-family: 'Source Serif 4', Georgia, serif;
+        }
+
         * {
             margin: 0;
             padding: 0;
@@ -14,18 +46,18 @@
         }
 
         body {
-            font-family: 'Helvetica Neue', Arial, sans-serif;
+            font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
             font-size: 10pt;
             line-height: 1.24;
-            color: #1a1a1a;
-            background: #f0f0f0;
+            color: var(--ink);
+            background: var(--desk);
         }
 
         .page {
             width: 210mm;
             min-height: 297mm;
             margin: 20px auto;
-            background: #fff;
+            background: var(--paper);
             padding: 8mm 14mm 5mm;
         }
 
@@ -34,8 +66,8 @@
             display: block;
             margin: 16px auto 0;
             padding: 8px 24px;
-            background: #1a1a1a;
-            color: #fff;
+            background: var(--ink);
+            color: var(--paper);
             border: none;
             border-radius: 4px;
             font-size: 13px;
@@ -43,11 +75,11 @@
             width: fit-content;
         }
 
-        .print-btn:hover { background: #333; }
+        .print-btn:hover { background: var(--muted); }
 
         /* Header */
         header {
-            border-bottom: 2px solid #1a1a1a;
+            border-bottom: 2px solid var(--ink);
             padding-bottom: 6px;
             margin-bottom: 7px;
         }
@@ -61,7 +93,7 @@
 
         header .title {
             font-size: 10pt;
-            color: #444;
+            color: var(--muted);
             margin-top: 1px;
             margin-bottom: 5px;
         }
@@ -71,11 +103,11 @@
             flex-wrap: wrap;
             gap: 4px 14px;
             font-size: 9pt;
-            color: #444;
+            color: var(--muted);
         }
 
         .contact a {
-            color: #444;
+            color: var(--muted);
             text-decoration: none;
         }
 
@@ -91,16 +123,16 @@
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 0.8px;
-            border-bottom: 1px solid #ccc;
+            border-bottom: 1px solid var(--rule);
             padding-bottom: 2px;
             margin-bottom: 4px;
-            color: #1a1a1a;
+            color: var(--ink);
         }
 
         /* Summary */
         .summary p {
             font-size: 9.2pt;
-            color: #222;
+            color: var(--body);
         }
 
         /* Skills */
@@ -116,7 +148,7 @@
 
         .skill-item span {
             font-size: 8.6pt;
-            color: #555;
+            color: var(--muted);
         }
 
         /* Experience */
@@ -138,7 +170,7 @@
 
         .job-header .company {
             font-size: 9pt;
-            color: #555;
+            color: var(--muted);
             font-style: italic;
         }
 
@@ -148,7 +180,7 @@
 
         .job-header .date {
             font-size: 8.5pt;
-            color: #666;
+            color: var(--muted);
             white-space: nowrap;
             margin-left: 8px;
         }
@@ -161,31 +193,31 @@
         .job ul li {
             font-size: 8.6pt;
             margin-bottom: 1px;
-            color: #222;
+            color: var(--body);
         }
 
         .summary .featured {
             margin-top: 3px;
             font-size: 9pt;
-            color: #444;
+            color: var(--muted);
         }
 
         .role-summary {
             font-size: 8.5pt;
             font-style: italic;
-            color: #555;
+            color: var(--muted);
             margin-bottom: 2px;
         }
 
         .client {
             font-size: 8.1pt;
-            color: #333;
+            color: var(--body);
             padding-left: 13px;
             margin-top: 2px;
         }
 
         .client strong {
-            color: #1a1a1a;
+            color: var(--ink);
         }
 
         /* Role sub-entries (multiple positions at one company) */
@@ -193,7 +225,7 @@
             position: relative;
             padding-left: 11px;
             margin-top: 5px;
-            border-left: 1.5px solid #ccc;
+            border-left: 1.5px solid var(--rule);
         }
 
         .job > .role::before {
@@ -203,7 +235,7 @@
             top: 4px;
             width: 6px;
             height: 6px;
-            background: #1a1a1a;
+            background: var(--ink);
             border-radius: 50%;
         }
 
@@ -221,7 +253,7 @@
 
         .role-date {
             font-size: 8pt;
-            color: #666;
+            color: var(--muted);
             white-space: nowrap;
             margin-left: 8px;
         }
@@ -245,18 +277,18 @@
 
         .cert-list li, .edu-list li {
             font-size: 9pt;
-            color: #222;
+            color: var(--body);
             margin-bottom: 2px;
         }
 
         .edu-list .school {
             font-size: 9pt;
-            color: #555;
+            color: var(--muted);
         }
 
         .languages p {
             font-size: 9pt;
-            color: #222;
+            color: var(--body);
         }
 
         /* Print styles */
@@ -266,6 +298,15 @@
         }
 
         @media print {
+            :root {
+                --desk: #fff;
+                --paper: #fff;
+                --ink: #1E3A30;
+                --body: #2E4A3F;
+                --muted: #4A5E54;
+                --rule: #B9B6A6;
+            }
+
             body {
                 background: #fff;
             }

@@ -5,19 +5,44 @@
     padding: 0;
 }
 
-/* Theme */
+/* Fonts (self-hosted, latin subset) */
+@font-face {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url("fonts/inter-latin.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Source Serif 4";
+    font-style: normal;
+    font-weight: 400 600;
+    font-display: swap;
+    src: url("fonts/source-serif-4-latin.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Source Serif 4";
+    font-style: italic;
+    font-weight: 400 600;
+    font-display: swap;
+    src: url("fonts/source-serif-4-latin-italic.woff2") format("woff2");
+}
+
+/* Theme (ffaber: Forest, Porcelain, ochre) */
 :root {
     color-scheme: light dark;
-    --bg: #ffffff;
-    --bg-alt: #f9fafb;
-    --text: #1a1a1a;
-    --text-body: #4b5563;
-    --text-muted: #6b7280;
-    --text-faint: #9ca3af;
-    --accent: #0d9488;
-    --accent-hover: #0f766e;
-    --border: #e5e7eb;
-    --nav-bg: rgba(255, 255, 255, 0.95);
+    --bg: #F3F2EC;
+    --bg-alt: #E8E6DB;
+    --text: #1E3A30;
+    --text-body: #2E4A3F;
+    --text-muted: #4A5E54;
+    --text-faint: #566A5F;
+    --accent: #1E3A30;
+    --accent-hover: #122A20;
+    --border: #D3D0C1;
+    --nav-bg: rgba(243, 242, 236, 0.95);
 }
 
 /* Dark palette — applied via system preference (unless overridden to light)
@@ -25,31 +50,31 @@
 @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
         color-scheme: dark;
-        --bg: #0f1115;
-        --bg-alt: #161a21;
-        --text: #f3f4f6;
-        --text-body: #b3bac5;
-        --text-muted: #8b93a1;
-        --text-faint: #667081;
-        --accent: #2dd4bf;
-        --accent-hover: #5eead4;
-        --border: #262b34;
-        --nav-bg: rgba(15, 17, 21, 0.9);
+        --bg: #1E3A30;
+        --bg-alt: #183029;
+        --text: #F3F2EC;
+        --text-body: #DAD9CE;
+        --text-muted: #BCC6BA;
+        --text-faint: #A8B5AA;
+        --accent: #D9A441;
+        --accent-hover: #E8BB62;
+        --border: #2F5144;
+        --nav-bg: rgba(30, 58, 48, 0.92);
     }
 }
 
 :root[data-theme="dark"] {
     color-scheme: dark;
-    --bg: #0f1115;
-    --bg-alt: #161a21;
-    --text: #f3f4f6;
-    --text-body: #b3bac5;
-    --text-muted: #8b93a1;
-    --text-faint: #667081;
-    --accent: #2dd4bf;
-    --accent-hover: #5eead4;
-    --border: #262b34;
-    --nav-bg: rgba(15, 17, 21, 0.9);
+    --bg: #1E3A30;
+    --bg-alt: #183029;
+    --text: #F3F2EC;
+    --text-body: #DAD9CE;
+    --text-muted: #BCC6BA;
+    --text-faint: #A8B5AA;
+    --accent: #D9A441;
+    --accent-hover: #E8BB62;
+    --border: #2F5144;
+    --nav-bg: rgba(30, 58, 48, 0.92);
 }
 
 :root[data-theme="light"] {
@@ -61,7 +86,7 @@ html {
 }
 
 body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     font-size: 18px;
     line-height: 1.7;
     color: var(--text);
@@ -277,6 +302,16 @@ a:hover {
     border-right: 3px solid currentColor;
     border-bottom: 3px solid currentColor;
     transform: rotate(45deg);
+}
+
+/* Long text in Source Serif 4 */
+.hero .summary,
+.skill-category p,
+.job li,
+.job .role-summary,
+.project p,
+.languages p {
+    font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
 }
 
 /* Sections */
@@ -604,6 +639,17 @@ a:hover {
 .languages p {
     font-size: 16px;
     color: var(--text-body);
+}
+
+.company-footer {
+    font-size: 15px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+}
+
+.company-footer .slash {
+    color: var(--accent);
+    font-weight: 700;
 }
 
 .copyright {
