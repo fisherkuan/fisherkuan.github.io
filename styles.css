@@ -30,7 +30,7 @@
     src: url("fonts/source-serif-4-latin-italic.woff2") format("woff2");
 }
 
-/* Theme (ffaber: Forest, Porcelain, ochre) */
+/* Theme (Forest, Porcelain, ochre) */
 :root {
     color-scheme: light dark;
     --bg: #F3F2EC;
@@ -231,7 +231,7 @@ a:hover {
     padding: 120px 24px;
 }
 
-/* ffaber slash: one thin ochre line at 60 degrees, decorative, behind the hero content.
+/* Hero slash: one thin ochre line at 60 degrees, decorative, behind the hero content.
    Small in the top margin by default (clear of the text on phones); large beside the text column on wide screens. */
 .hero-slash {
     position: absolute;
@@ -672,16 +672,6 @@ a:hover {
 .languages p {
     font-size: 16px;
     color: var(--text-body);
-}
-
-.company-footer {
-    font-size: 15px;
-    color: var(--text-muted);
-    margin-bottom: 8px;
-}
-
-.company-footer .slash {
-    color: var(--ochre);
 }
 
 .copyright {
