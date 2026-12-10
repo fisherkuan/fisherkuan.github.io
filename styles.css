@@ -210,12 +210,6 @@ a:hover {
     margin-bottom: 16px;
 }
 
-.hero .title {
-    font-size: 24px;
-    color: var(--accent);
-    margin-bottom: 8px;
-}
-
 .hero .tagline {
     font-size: 18px;
     color: var(--text-muted);
@@ -611,10 +605,6 @@ a:hover {
 @media (max-width: 768px) {
     .hero h1 {
         font-size: 36px;
-    }
-
-    .hero .title {
-        font-size: 18px;
     }
 
     .hero .summary {
