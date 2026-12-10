@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0d9488"/>
-  <text x="32" y="43" font-family="-apple-system, 'Segoe UI', Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">FK</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><rect width="512" height="512" fill="#1E3A30"/><path fill="#F3F2EC" transform="translate(131.67 334.28) scale(0.11719 -0.11719)" d="M180 0H370V644H1013V812H370V1322H1081V1490H180Z"/><path fill="#D9A441" transform="translate(278.15 334.28) scale(0.11719 -0.11719)" d="M692 1560H526L46 -224H212Z"/></svg>

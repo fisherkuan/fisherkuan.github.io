@@ -5,19 +5,45 @@
     padding: 0;
 }
 
-/* Theme */
+/* Fonts (self-hosted, latin subset) */
+@font-face {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url("fonts/inter-latin.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Source Serif 4";
+    font-style: normal;
+    font-weight: 200 900;
+    font-display: swap;
+    src: url("fonts/source-serif-4-latin.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Source Serif 4";
+    font-style: italic;
+    font-weight: 200 900;
+    font-display: swap;
+    src: url("fonts/source-serif-4-latin-italic.woff2") format("woff2");
+}
+
+/* Theme (Forest, Porcelain, ochre) */
 :root {
     color-scheme: light dark;
-    --bg: #ffffff;
-    --bg-alt: #f9fafb;
-    --text: #1a1a1a;
-    --text-body: #4b5563;
-    --text-muted: #6b7280;
-    --text-faint: #9ca3af;
-    --accent: #0d9488;
-    --accent-hover: #0f766e;
-    --border: #e5e7eb;
-    --nav-bg: rgba(255, 255, 255, 0.95);
+    --bg: #F3F2EC;
+    --bg-alt: #E8E6DB;
+    --text: #1E3A30;
+    --text-body: #2E4A3F;
+    --text-muted: #4A5E54;
+    --text-faint: #566A5F;
+    --accent: #1E3A30;
+    --accent-hover: #122A20;
+    --border: #D3D0C1;
+    --nav-bg: rgba(243, 242, 236, 0.95);
+    --ochre: #D9A441;
 }
 
 /* Dark palette — applied via system preference (unless overridden to light)
@@ -25,31 +51,31 @@
 @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
         color-scheme: dark;
-        --bg: #0f1115;
-        --bg-alt: #161a21;
-        --text: #f3f4f6;
-        --text-body: #b3bac5;
-        --text-muted: #8b93a1;
-        --text-faint: #667081;
-        --accent: #2dd4bf;
-        --accent-hover: #5eead4;
-        --border: #262b34;
-        --nav-bg: rgba(15, 17, 21, 0.9);
+        --bg: #1E3A30;
+        --bg-alt: #183029;
+        --text: #F3F2EC;
+        --text-body: #DAD9CE;
+        --text-muted: #BCC6BA;
+        --text-faint: #A8B5AA;
+        --accent: #D9A441;
+        --accent-hover: #E8BB62;
+        --border: #2F5144;
+        --nav-bg: rgba(30, 58, 48, 0.92);
     }
 }
 
 :root[data-theme="dark"] {
     color-scheme: dark;
-    --bg: #0f1115;
-    --bg-alt: #161a21;
-    --text: #f3f4f6;
-    --text-body: #b3bac5;
-    --text-muted: #8b93a1;
-    --text-faint: #667081;
-    --accent: #2dd4bf;
-    --accent-hover: #5eead4;
-    --border: #262b34;
-    --nav-bg: rgba(15, 17, 21, 0.9);
+    --bg: #1E3A30;
+    --bg-alt: #183029;
+    --text: #F3F2EC;
+    --text-body: #DAD9CE;
+    --text-muted: #BCC6BA;
+    --text-faint: #A8B5AA;
+    --accent: #D9A441;
+    --accent-hover: #E8BB62;
+    --border: #2F5144;
+    --nav-bg: rgba(30, 58, 48, 0.92);
 }
 
 :root[data-theme="light"] {
@@ -61,7 +87,7 @@ html {
 }
 
 body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     font-size: 18px;
     line-height: 1.7;
     color: var(--text);
@@ -194,6 +220,8 @@ a:hover {
 /* Hero Section */
 .hero {
     position: relative;
+    isolation: isolate;
+    overflow: hidden;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -201,6 +229,40 @@ a:hover {
     align-items: center;
     text-align: center;
     padding: 120px 24px;
+}
+
+/* Hero slash: one thin ochre line at 60 degrees from horizontal, from the hero's top edge to its
+   bottom edge, behind the content. Decorative. The line is tilted 30deg from vertical, so its length
+   is hero height / cos(30deg); the hero clips what sticks out.
+   Wide screens: centred at 25% of the hero width, left of the text column.
+   Narrow screens: hangs from the top edge at a fixed offset, so it runs through the empty top-left
+   corner and leaves the screen below the tagline, whatever the hero height. */
+.hero-slash {
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    left: 110px;
+    width: 1.5px;
+    height: calc(100% / 0.8660254);
+    background: var(--ochre);
+    transform-origin: 50% 0;
+    transform: rotate(30deg);
+    pointer-events: none;
+}
+
+@media (min-width: 1280px) {
+    .hero-slash {
+        top: 50%;
+        left: 25%;
+        transform-origin: 50% 50%;
+        transform: translate(-50%, -50%) rotate(30deg);
+    }
+}
+
+@media print {
+    .hero-slash {
+        display: none;
+    }
 }
 
 .hero h1 {
@@ -245,6 +307,48 @@ a:hover {
 
 .contact-links svg {
     flex-shrink: 0;
+}
+
+/* Scroll hint */
+.scroll-hint {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--text-muted);
+    transition: color 0.2s ease;
+}
+
+.scroll-hint:hover {
+    color: var(--accent);
+}
+
+.scroll-text {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 8px;
+}
+
+.scroll-arrow {
+    width: 16px;
+    height: 16px;
+    border-right: 3px solid currentColor;
+    border-bottom: 3px solid currentColor;
+    transform: rotate(45deg);
+}
+
+/* Long text in Source Serif 4 */
+.hero .summary,
+.skill-category p,
+.job li,
+.job .role-summary,
+.project p,
+.languages p {
+    font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
 }
 
 /* Sections */
@@ -587,7 +691,8 @@ a:hover {
 
     .nav,
     a,
-    .project-link {
+    .project-link,
+    .scroll-hint {
         transition: none;
     }
 }
