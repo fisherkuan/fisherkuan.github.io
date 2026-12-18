@@ -783,3 +783,105 @@ a:hover {
     margin: -6px 0 12px;
     font-size: 15px;
 }
+
+/* Splitje project page (FK-947) */
+.page-hero {
+    padding: 140px 0 56px;
+    text-align: center;
+}
+
+.page-hero h1 {
+    font-size: 52px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+}
+
+.page-hero .tagline {
+    font-size: 20px;
+    color: var(--text-muted);
+    margin-bottom: 32px;
+}
+
+.store-badge {
+    display: inline-block;
+    line-height: 0;
+    margin-top: 8px;
+}
+
+.store-badge img {
+    display: block;
+    height: 56px;
+    width: auto;
+}
+
+.shots {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.shots img {
+    width: 100%;
+    height: auto;
+    border-radius: 18px;
+    border: 1px solid var(--border);
+    display: block;
+}
+
+.section .prose {
+    font-size: 18px;
+    color: var(--text-body);
+    margin-bottom: 40px;
+    max-width: 640px;
+}
+
+.section h2:not(:first-child) {
+    margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+    .page-hero {
+        padding: 120px 0 40px;
+    }
+
+    .page-hero h1 {
+        font-size: 36px;
+    }
+
+    .page-hero .tagline {
+        font-size: 18px;
+    }
+
+    .section .prose {
+        font-size: 17px;
+        margin-bottom: 32px;
+    }
+}
+
+@media (max-width: 560px) {
+    /* Swipeable row so three phones stay readable */
+    .shots {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 14px;
+        margin: 0 -24px;
+        padding: 0 24px 8px;
+    }
+
+    .shots img {
+        flex: 0 0 72%;
+        width: 72%;
+        scroll-snap-align: center;
+    }
+}
+
+.page-hero .tagline {
+    text-wrap: balance;
+}
+
+.section .prose + h2,
+.section h2:has(+ .prose) {
+    margin-bottom: 12px;
+}
