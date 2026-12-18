@@ -1,0 +1,9 @@
+/* Social preview cards: same palette and type as styles.css (light default). */
+@font-face { font-family: "Inter"; font-weight: 100 900; src: url("../../fonts/inter-latin.woff2") format("woff2"); }
+:root { --bg:#F3F2EC; --text:#1E3A30; --text-body:#2E4A3F; --text-muted:#4A5E54; --ochre:#D9A441; }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { width:1200px; height:var(--h, 630px); overflow:hidden; position:relative; background:var(--bg); color:var(--text);
+       font-family:"Inter",-apple-system,sans-serif; }
+/* Hero slash: one thin ochre line, 60deg from horizontal, top edge to bottom edge. */
+.slash { position:absolute; top:0; width:2px; height:calc(100% / 0.8660254); background:var(--ochre);
+         transform-origin:50% 0; transform:rotate(30deg); }
